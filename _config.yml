@@ -5,8 +5,8 @@
 
 title: "Living Lab Portugal"
 description: "A OneSTOP Living Lab for the detection and monitoring of invasive alien species in Portugal."
-url: "https://pensoft.github.io"    # e.g. https://portugal.onestop-project.eu once the domain is set
-baseurl: "/onestop-lab-portugal"    # leave empty when a custom domain is used
+url: "https://portugal.onestop-project.eu"
+baseurl: ""    # custom domain, see the CNAME file
 
 # true = hide the site from search engines (preview). Set to false at launch.
 noindex: true
